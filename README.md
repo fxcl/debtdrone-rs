@@ -18,7 +18,7 @@ Technical debt analysis CLI using AST parsing. Detects complex functions, code s
 
 ### Pre-built Binaries
 
-Download pre-built binaries from the [releases page](https://github.com/endrilickollari/debtdrone-cli/releases).
+Download pre-built binaries from the [releases page](fxcl/debtdrone-rs/releases).
 
 Available platforms:
 - Linux (amd64, arm64)
@@ -34,7 +34,7 @@ cargo install debtdrone
 ### From Source
 
 ```bash
-git clone https://github.com/endrilickollari/debtdrone-cli.git
+git clone https://github.com/fxcl/debtdrone-rs.git
 cd debtdrone-cli/debtdrone-rs
 cargo install --path .
 ```
